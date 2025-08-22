@@ -1,0 +1,7 @@
+length,width,height,weight,optimized_box
+10,5,4,2,Small_Box
+12,6,5,3,Small_Box
+20,10,15,5,Medium_Box
+25,12,18,7,Medium_Box
+50,30,40,20,Large_Box
+55,35,45,25,Large_Box
